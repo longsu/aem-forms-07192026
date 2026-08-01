@@ -1,4 +1,4 @@
-# Your Project's Title...
+# AEM Forms with EDS 07192026 
 Your project's description...
 
 ## Environments
@@ -111,4 +111,7 @@ The AEM Forms runtime core libraries (`@aemforms/af-core` and `@aemforms/af-form
 
 5. **Verify the Update**
    - Check that files in `blocks/form/rules/model/` have been updated
+<<<<<<< HEAD
 >>>>>>> 278b245 (Initial commit)
+=======
+>>>>>>> ef08479 (README)
